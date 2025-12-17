@@ -1,0 +1,1 @@
+# 1den 10a kadar ve çift sayıları konsolda yazdırma örnekleri bu repoda
